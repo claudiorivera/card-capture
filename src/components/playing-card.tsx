@@ -14,7 +14,7 @@ export function PlayingCard({
 	return (
 		<Card
 			className={cn(
-				"flex h-24 w-14 flex-col items-center justify-center border-2 font-black text-xs sm:h-36 sm:text-xl md:w-24",
+				"flex h-24 w-14 flex-col items-center justify-center border-2 text-xs font-black sm:h-36 sm:text-xl md:w-24",
 				"has-data-red-suit:text-red-500",
 				"group-data-[state=selected]/card-slot:animate-wiggle group-data-[state=selected]/card-slot:border-blue-500",
 				className,

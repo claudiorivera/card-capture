@@ -3,7 +3,7 @@ import type { PlayingCard } from "#/lib/core/cards";
 
 export function DrawDeck({ cards }: { cards: PlayingCard[] }) {
 	return (
-		<Card className="relative h-24 w-14 border-2 font-black text-xl sm:h-36 md:w-24">
+		<Card className="relative h-24 w-14 border-2 text-xl font-black sm:h-36 md:w-24">
 			<svg
 				className="absolute inset-0 size-full"
 				viewBox="0 0 100 100"
@@ -26,7 +26,7 @@ export function DrawDeck({ cards }: { cards: PlayingCard[] }) {
 				<rect width="100" height="100" fill="url(#hatch)" />
 			</svg>
 
-			<div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transform rounded-lg bg-background px-2 py-1 text-foreground text-xs sm:text-xl">
+			<div className="bg-background text-foreground absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 transform rounded-lg px-2 py-1 text-xs sm:text-xl">
 				{cards.length}
 			</div>
 		</Card>
